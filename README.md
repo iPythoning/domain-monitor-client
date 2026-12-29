@@ -1,8 +1,8 @@
 # domain-monitor-client
 
-Pure client-side Domain & SSL Certificate Expiry Monitor powered by browser RDAP +  — zero backend, zero signup, privacy-first.
+Pure client-side Domain & SSL Certificate Expiry Monitor powered by browser RDAP + `crt.sh` — zero backend, zero signup, privacy-first.
 
-纯客户端域名与 SSL 证书过期监控工具：基于浏览器 RDAP 与 ，零后端、免注册、本地运行。
+纯客户端域名与 SSL 证书过期监控工具：基于浏览器 RDAP 与 `crt.sh`，零后端、免注册、本地运行。
 
 - **Live Demo / 在线使用**: https://ipythoning.github.io/domain-monitor-client/
 - **Ecosystem / 相关平台**: [PulseAgent.io](https://pulseagent.io) (Global) · [PaibaoWork](https://www.paibaowork.com) (中文官网)
